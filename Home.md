@@ -1,22 +1,12 @@
-Welcome to the ioprojectarchitecture wiki!
+Aplikacja Scenario Quality Checker stworzona na potrzeby projektu z Inżynierii Oprogramowania. 
 
-##  Sprint 1
-### Retrospektywa sprintu
-#### Sprint overview:
-- Sprint rozpoczęty 7.12.2020
-- Odbyły się 4 calle (poniedziałki i piątki) -  7.12, 11.12, 14.12,  18.12
-- Projekt podzielony był na 2 milestony: 
-- przygotowanie rdzenia aplikacji z endpointami RESTowymi (7-13.12) 
-- przygotowanie funkcjonalności dodatkowej (14-18.12)
+Aplikacja ma za zadanie ułatwiać zarządzanie oraz przetwarzanie scenariuszy działania aplikacji, ułatwiając planowanie prac i odnajdowania przypadków do rozpatrzenia, co jest kluczowe w wypadku projektowania większych aplikacji.
 
-#### Plany na przyszłe sprinty:
-- Praca na osobnych branchach, przy zablokowaniu maina przed bezpośrednim pushem
-- Utrzymanie systematyczności callów
-- Prowadzenie review przez przynajmniej 1 członka zespołu
+## Team
+- [Filip Szóstak](https://github.com/Cheriit) - ScrumMaster
+- [Wiktor Górczak](https://github.com/wiktorgorczak) - Proxy PO
+- [Piotr Góreczny](https://github.com/ajana4096)
 
-#### Rzeczy do zaprzestania:
-- unikanie zatwierdzania branchów przez samego siebie
 
-#### Rzeczy do unikania:
-- niestosowanie konwencji nazewnictwa 
-- działanie na jednym branchu
+## Project goal
+Application for analying use case scenarios offering REST interface - preparing class model, REST endpoints and three use case analysis functions.
